@@ -1,0 +1,30 @@
+<project>
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.racinggame</groupId>
+  <artifactId>racing-game</artifactId>
+  <version>0.0.1-SNAPSHOT</version>
+  <properties>
+  <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+  <maven.compiler.source>21</maven.compiler.source>
+  <mavencompiler.target>21</mavencompiler.target>
+  </properties>
+  <!--JavaFX Controls (Stage, Scene, Canvas-->
+  <dependencies>
+  <dependency>
+  <groupId>org.openjfx</groupId>
+  <artifactId>javafx-controls</artifactId>
+ <version>21.0.2</version>
+ </dependency>
+ 
+ 
+ <!-- JavaFX Media (Music & Sound Effects)-->
+ <dependency>
+ <groupId>org.openjfx</groupId>
+ <artifactId>javafx-media</artifactId>
+ <version>21.0.2</version>
+ </dependency>
+ </dependencies>
+ 
+ 
+ </project>
+ 
